@@ -1074,7 +1074,7 @@ public class Font implements java.io.Serializable
             if (cause instanceof FontFormatException) {
                 throw (FontFormatException)cause;
             }
-            throw new IOException("Problem reading font data.");
+            throw new IOException("Problem reading font data.", t);
         }
     }
 
